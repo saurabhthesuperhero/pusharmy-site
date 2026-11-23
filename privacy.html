@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy · Push Army</title><meta name="description" content="How Push Army handles your data: on-device camera counting, no ads, no selling of data."><link rel="stylesheet" href="style.css"></head><body><main>
+<span class="tag">PRIVACY</span><h1>Privacy Policy</h1><p>Last updated: 24 November 2026 · App: Push Army (<code>com.saikaizen.pusharmy</code>)</p>
+<div class="card"><strong>The short version:</strong> no ads, ever. We never sell, rent or trade your data, and we use no advertising ID and no ad trackers. The camera is processed on your phone and no image or video is uploaded. We collect crash reports and a few anonymous usage counts to fix bugs and improve the app. The Club is optional; if you join, we keep the profile and set numbers you choose to share.</div>
+
+<h2>Camera</h2><p>The app uses your camera only while you do a set, to count push-ups. Each frame is analysed on your device by Google ML Kit pose detection and then discarded. We never upload video or photos from the camera. <strong>Reels (optional):</strong> only if you turn on REEL for a set, that set's video and the pose points the app saw are saved on your phone so it can make a reel for you there; the last three recordings are kept for at most 48 hours, then deleted. A finished reel is saved to your phone's Movies folder and shared only where you choose. Google ML Kit may send Google anonymous usage and performance metrics (for example, how long detection takes) as described in the <a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>; it does not send your images.</p>
+
+<h2>Data stored on your phone</h2><p>Your sets (date, number of push-ups, rejected attempts, form score, depth and timing), your daily goal, badges and settings are stored on your device. Uninstalling the app deletes them, unless you turned on Club backup (below).</p>
+
+<h2>Sign-in (Firebase Authentication)</h2><p>To give each install a stable, private identity for The Club, the app signs in <strong>anonymously</strong> with Google Firebase Authentication: Firebase creates a random user id; no name or email is involved. If you choose "Save my progress" with <strong>Google sign-in</strong>, Firebase receives your Google account's id, email address and name so you can sign in on a new phone. We use them only to sign you in; they are never shown to other members.</p>
+
+<h2>Crash reports (Firebase Crashlytics)</h2><p>When the app crashes or hits a serious error, Firebase Crashlytics sends a report: the error and stack trace, app version, phone model, Android version, free memory/storage, the time, and a random installation id. Reports contain no camera images and no set history. We use them only to find and fix bugs. Crashlytics keeps reports for 90 days.</p>
+
+<h2>Usage statistics (Google Analytics for Firebase)</h2><p>The app sends a few anonymous events so we know which features help people: a set was finished (number of reps, push-up variation, side or front view), the daily goal was reached, a reel was made (layout and length), something was shared (format only), the paywall was opened, a purchase was made (plan only, never payment details). Firebase adds standard device data (app version, phone model, Android version, country and language derived from the device, a random app-instance id). <strong>We turned off the advertising ID, ad personalisation and ad-data sharing</strong>; analytics data is never used for advertising. Google Analytics keeps event data for 14 months. The Firebase and Google privacy terms apply: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+<h2>Purchases</h2><p>Push Army Premium (also called Pro) is sold through Google Play Billing. Google processes the payment; we never see your card or payment details. We receive only whether your subscription is active (and our server may confirm this with Google Play).</p>
+
+<h2>Notifications</h2><p>If you turn on the daily reminder, it is scheduled on your phone; no data leaves your device for it. If you join The Club and turn on Club notifications (for example race results), we store a Firebase Cloud Messaging device token so our server can send them.</p>
+
+<h2>The Club (optional)</h2><p>The Club is the community part of Push Army. If you join, our server (Cloudflare Workers and D1, database in the Asia-Pacific region) stores:</p>
+<ul>
+<li>your <strong>handle</strong>, generated member mark, <strong>country</strong> (only if you choose to show it) and a short <strong>bio</strong> (optional, up to 40 characters);</li>
+<li>an optional <strong>profile photo</strong> (only if you add one; shrunk to 128 px on your phone before upload);</li>
+<li>your <strong>verified set numbers</strong>: rep count, form score, depth, timing, variation, date and time zone offset. Never images or video;</li>
+<li>a device-integrity result from Google Play Integrity, used only to keep boards fair;</li>
+<li>reactions you give, people you follow or block, reports you send, and the notification token above;</li>
+<li><strong>backup (optional, signed-in with Google only):</strong> one compressed copy of your on-phone history and settings, so you can restore it on a new phone.</li>
+</ul>
+<p>Your handle, mark, country, bio, photo and set numbers are visible to other members on boards, races and the feed. Your Firebase user id and email are never shown.</p>
+<p><strong>Retention:</strong> individual Club sets are folded into daily totals after 30 days. Everything else is kept while your Club account exists and is deleted when you delete it (below). Reports are kept until they are reviewed.</p>
+
+<h2>Deleting your data</h2><p>You can delete your Club account and everything above (profile, photo, sets, backup, follows, tokens) at any time: use <strong>Delete my Club account</strong> in the app's settings when available, or email <a href="mailto:superprogrammersaurabh@gmail.com?subject=Push%20Army%20data%20deletion">superprogrammersaurabh@gmail.com</a> with the subject "Push Army data deletion" and your handle. We delete it within 30 days and confirm by email. Data only on your phone is deleted by uninstalling the app. To reset analytics, clear the app's data or reinstall.</p>
+
+<h2>Who we share data with</h2><p>Only the service providers that run the app for us: Google (Firebase Authentication, Crashlytics, Analytics, Cloud Messaging, Play Billing, Play Integrity, ML Kit) and Cloudflare (Club server and database). We do not sell or share data with advertisers or data brokers, and there are no ads in the app. Data is encrypted in transit (HTTPS).</p>
+
+<h2>Children</h2><p>The app is not directed at children under 13, and we do not knowingly collect data from them. If you believe a child has joined The Club, contact us and we will delete the account.</p>
+
+<h2>Changes</h2><p>If we add a service that handles your data, we will update this page before the release that adds it.</p>
+
+<h2>Contact</h2><p><a href="mailto:superprogrammersaurabh@gmail.com">superprogrammersaurabh@gmail.com</a></p>
+<footer><a href="index.html">Push Army</a> · <a href="terms.html">Terms of use</a></footer></main></body></html>
